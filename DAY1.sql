@@ -1,0 +1,11 @@
+-- select 'Welcome to my Sql' AS MESSAGE;
+-- SELECT 100+200 AS TOTAL, 425*100.0/500 AS PERCENTAGE 
+-- SELECT version() AS MY_SQLVERSON, current_date() AS TODAY
+-- SELECT ' Abdulahad ' AS NAME, 21 AS AGE, ' Malegaon ' AS CITY  
+-- SELECT 5000 AS AMOUNT, 5000*0.18 AS TAX_AMOUNT, 5000+0.18*5000 AS TOTAL;
+-- SELECT (75+80+92+68+85)/5 AS Average;
+-- SELECT curdate() AS Today, version() AS MYSQL_Vers
+-- SELECT 12000*0.15 AS Discount; 
+-- SELECT My_First_Query AS Message ;
+-- SELECT 2000*0.18 AS GST;
+
