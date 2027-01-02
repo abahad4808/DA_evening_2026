@@ -1,0 +1,97 @@
+-- DAY 14  
+
+-- SHOW DATABASES;
+-- SHOW TABLES;
+-- USE retail_analytics;
+-- SELECT product_name,price,
+-- CASE 
+-- WHEN price >= 20000 THEN "primium"
+-- WHEN price >= 5000 THEN "standerd"
+-- ELSE "buget" END AS sigment
+-- FROM products;
+-- SELECT SUM(CASE WHEN status="completed"  THEN 1 ELSE 0 END ) AS completed,
+--  SUM(CASE WHEN status="cancelled"  THEN 1 ELSE 0 END ) AS canceled
+-- FROM orders;
+-- SELECT round(100 * SUM(status="cancelled") / COUNT(*),2) AS cancellation_pct
+-- 	FROM orders;
+ -- SELECT
+--      product_id,
+--      product_name,
+--      price,
+--      CASE
+--          WHEN price <= 5000 THEN 'Budget'
+--          ELSE 'Expensive'
+--     END AS price_category
+-- FROM products;
+-- SHOW DATABASES;
+-- USE retail_analytics;
+-- SELECT
+--     product_name,
+--     price,
+--     CASE
+--         WHEN price < 5000 THEN 'Low'
+--         WHEN price <= 10000 THEN 'Medium'
+--         ELSE 'High'
+--     END AS price_segment
+-- FROM products;
+-- SELECT
+--     status,
+--     COUNT(*) AS total_orders
+-- FROM orders
+-- WHERE status IN ('Completed', 'Cancelled')
+-- GROUP BY status;
+-- SELECT
+--     COUNT(*) AS total_orders,
+--     SUM(CASE
+--         WHEN status = 'Cancelled' THEN 1
+--         ELSE 0
+--     END) AS cancelled_orders,
+--     ROUND(
+--         SUM(CASE
+--             WHEN status = 'Cancelled' THEN 1
+--             ELSE 0
+--         END) * 100.0 / NULLIF(COUNT(*), 0),
+--         2
+--     ) AS cancellation_percentage
+-- FROM orders;
+-- SELECT
+--     order_id,
+--     product_id,
+--     quantity,
+--     CASE
+--         WHEN quantity = 1 THEN 'Small'
+--         WHEN quantity = 2 THEN 'Medium'
+--         ELSE 'Large'
+--     END AS quantity_category
+-- FROM order_items;
+-- SELECT
+--     category,
+--     COUNT(*) AS premium_products
+-- FROM products
+-- WHERE price > 10000
+-- GROUP BY category
+-- ORDER BY premium_products DESC;
+-- SELECT
+--     product_id,
+--     product_name,
+--     price,
+--     CASE
+--         WHEN price >= 10000 THEN 'High'
+--         ELSE 'Low'
+--     END AS price_label
+-- FROM products;
+-- SELECT
+--     COUNT(*) AS total_orders,
+--     SUM(CASE
+--         WHEN status = 'Cancelled' THEN 1
+--         ELSE 0
+--     END) AS cancelled_orders
+-- FROM orders;
+-- SELECT
+--     product_name,
+--     price,
+--     CASE
+--         WHEN price >= 10000 THEN 'High'
+--         ELSE 'Low'
+--     END AS price_category
+-- FROM products;
